@@ -8,7 +8,7 @@ A fast, lightweight, native desktop **PE/ELF disassembler**, **CFG viewer**, and
 
 ## Download
 
-Pre-built binaries for **Windows (x64)** and **Linux (x86_64 X11)** are available on the **[Releases Page](https://github.com)**.
+Pre-built binaries for **Windows (x64)** and **Linux (x86_64 X11)** are available on the **[Releases Page](https://github.com/reynaksr123/binary-shark/releases)**.
 
 | Platform | Archive | SHA-256 Checksum |
 | :--- | :--- | :--- |
