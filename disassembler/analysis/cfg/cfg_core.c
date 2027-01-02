@@ -5,7 +5,7 @@
 #include <stdlib.h>
 #include <string.h>
 
-/* ---------- growable vectors ---------- */
+/* growable vectors */
 
 int cfg_push_u32(u32 **arr, u32 *n, u32 *cap, u32 v)
 {
@@ -50,7 +50,7 @@ void cfg_dedup_u64(u64 *v, u32 *n)
     *n = j + 1;
 }
 
-/* ---------- image helpers ---------- */
+/* image helpers */
 
 int cfg_is_code_section(const image_section_t *sec)
 {
@@ -74,7 +74,7 @@ int cfg_section_of(const image_t *img, u64 addr, const image_section_t **out)
     return 0;
 }
 
-/* ---------- lookups ---------- */
+/* lookups */
 
 u32 cfg_block_index_exact(const cfg_function_t *f, u64 addr)
 {
@@ -193,7 +193,7 @@ const cfg_function_t *cfg_function_by_name(const cfg_engine_t *e, const char *na
     return NULL;
 }
 
-/* ---------- lifecycle ---------- */
+/* lifecycle */
 
 cfg_engine_t *cfg_create(const image_t *img)
 {
